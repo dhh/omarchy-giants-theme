@@ -11,17 +11,17 @@ and subtitles remain exact and uniform across the entire series.
 
 | Figure | Why they belong in the series | Wallpaper |
 | --- | --- | --- |
-| Alan Turing | Formalized computation and algorithms with the Turing machine, establishing theoretical computer science and the universal machine. | [1-alan-turing.jpg](backgrounds/1-alan-turing.jpg) |
-| Claude Shannon | Founded information theory and proved Boolean algebra could design digital switching circuits, defining the bit and channel capacity. | [2-claude-shannon.jpg](backgrounds/2-claude-shannon.jpg) |
-| John von Neumann | Defined the stored-program computer architecture (EDVAC) and pioneered merge sort, numerical analysis, and cellular automata. | [3-john-von-neumann.jpg](backgrounds/3-john-von-neumann.jpg) |
-| Grace Hopper | Developed one of the first compilers and helped define COBOL, making programming more accessible for business computing. | [4-grace-hopper.jpg](backgrounds/4-grace-hopper.jpg) |
-| John Backus | Led the creation of FORTRAN, introduced BNF with Peter Naur, and pioneered functional programming. | [5-john-backus.jpg](backgrounds/5-john-backus.jpg) |
-| John McCarthy | Invented Lisp and garbage collection, establishing symbolic computation, conditional expressions, and the foundations of AI. | [6-john-mccarthy.jpg](backgrounds/6-john-mccarthy.jpg) |
-| Edsger Dijkstra | Shaped algorithm design, structured programming, semaphores, and formal program construction. | [7-edsger-dijkstra.jpg](backgrounds/7-edsger-dijkstra.jpg) |
-| C. A. R. Hoare | Developed Quicksort, Hoare logic, and foundational ideas for specifying and verifying programs and concurrent systems. | [8-tony-hoare.jpg](backgrounds/8-tony-hoare.jpg) |
-| Donald Knuth | Established foundational work in algorithm analysis and created TeX, a standard for technical typesetting. | [9-donald-knuth.jpg](backgrounds/9-donald-knuth.jpg) |
-| Ken Thompson | Co-created Unix, contributed to B, Plan 9, UTF-8, and Go, and helped define the modern operating-systems tradition. | [10-ken-thompson.jpg](backgrounds/10-ken-thompson.jpg) |
-| Edgar F. Codd | Invented the relational database model and relational algebra, establishing the mathematical foundation for SQL and modern data systems. | [11-edgar-codd.jpg](backgrounds/11-edgar-codd.jpg) |
+| Alan Turing | Formalized computation and algorithms with the Turing machine, establishing theoretical computer science and the universal machine. | [01-alan-turing.jpg](backgrounds/01-alan-turing.jpg) |
+| Claude Shannon | Founded information theory and proved Boolean algebra could design digital switching circuits, defining the bit and channel capacity. | [02-claude-shannon.jpg](backgrounds/02-claude-shannon.jpg) |
+| John von Neumann | Defined the stored-program computer architecture (EDVAC) and pioneered merge sort, numerical analysis, and cellular automata. | [03-john-von-neumann.jpg](backgrounds/03-john-von-neumann.jpg) |
+| Grace Hopper | Developed one of the first compilers and helped define COBOL, making programming more accessible for business computing. | [04-grace-hopper.jpg](backgrounds/04-grace-hopper.jpg) |
+| John Backus | Led the creation of FORTRAN, introduced BNF with Peter Naur, and pioneered functional programming. | [05-john-backus.jpg](backgrounds/05-john-backus.jpg) |
+| John McCarthy | Invented Lisp and garbage collection, establishing symbolic computation, conditional expressions, and the foundations of AI. | [06-john-mccarthy.jpg](backgrounds/06-john-mccarthy.jpg) |
+| Edsger Dijkstra | Shaped algorithm design, structured programming, semaphores, and formal program construction. | [07-edsger-dijkstra.jpg](backgrounds/07-edsger-dijkstra.jpg) |
+| C. A. R. Hoare | Developed Quicksort, Hoare logic, and foundational ideas for specifying and verifying programs and concurrent systems. | [08-tony-hoare.jpg](backgrounds/08-tony-hoare.jpg) |
+| Donald Knuth | Established foundational work in algorithm analysis and created TeX, a standard for technical typesetting. | [09-donald-knuth.jpg](backgrounds/09-donald-knuth.jpg) |
+| Edgar F. Codd | Invented the relational database model and relational algebra, establishing the mathematical foundation for SQL and modern data systems. | [10-edgar-codd.jpg](backgrounds/10-edgar-codd.jpg) |
+| Ken Thompson | Co-created Unix, contributed to B, Plan 9, UTF-8, and Go, and helped define the modern operating-systems tradition. | [11-ken-thompson.jpg](backgrounds/11-ken-thompson.jpg) |
 | Dennis Ritchie | Created C and co-developed Unix with Ken Thompson; both remain foundational to systems software. | [12-dennis-ritchie.jpg](backgrounds/12-dennis-ritchie.jpg) |
 
 The research was cross-checked against institutional histories and profiles:
@@ -54,8 +54,8 @@ The research was cross-checked against institutional histories and profiles:
 | Edsger Dijkstra | [Edsger Dijkstra 1994.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Dijkstra_1994.jpg) | Andreas F. Borchert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | C. A. R. Hoare | [Sir Tony Hoare IMG 5102.jpg](https://commons.wikimedia.org/wiki/File:Sir_Tony_Hoare_IMG_5102.jpg) | Rama | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en) |
 | Donald Knuth | [2012-06-16 Don Knuth on An Algorithmic View of the Universe.jpg](https://commons.wikimedia.org/wiki/File:2012-06-16_Don_Knuth_on_An_Algorithmic_View_of_the_Universe.jpg) | orcmid | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
-| Ken Thompson | [Brian Kernighan and Ken Thompson.jpg](https://commons.wikimedia.org/wiki/File:Brian_Kernighan_and_Ken_Thompson.jpg) | A.C.Diller | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Edgar F. Codd | [Edgar F Codd.jpg](https://en.wikipedia.org/wiki/File:Edgar_F_Codd.jpg) (IBM Research archival portrait) | IBM Research / Wikipedia archival reference | Non-free historical reference (illustrated reinterpretation only) |
+| Ken Thompson | [Brian Kernighan and Ken Thompson.jpg](https://commons.wikimedia.org/wiki/File:Brian_Kernighan_and_Ken_Thompson.jpg) | A.C.Diller | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Dennis Ritchie | [Dennis Ritchie (right) Receiving Japan Prize.jpeg](https://commons.wikimedia.org/wiki/File:Dennis_Ritchie_(right)_Receiving_Japan_Prize.jpeg) | Denise Panyik-Dale | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 
 ## Generation notes
