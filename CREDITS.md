@@ -3,10 +3,9 @@
 All twelve wallpapers are unified archival mild-sepia prints on aged rag paper,
 pairing each individual's portrait with historically accurate drafting-ink
 diagrams, equations, and code from their foundational work. Portraits are
-composited directly from archival photographs onto the mild-sepia vellum (except
-Edgar F. Codd, which uses an archival illustrated reinterpretation). Captions
-were typeset separately in Liberation Sans so names and subtitles remain exact
-and uniform across the entire series.
+composited directly from native high-resolution archival photographs onto the
+mild-sepia vellum. Captions were typeset separately in Liberation Sans so names
+and subtitles remain exact and uniform across the entire series.
 
 ## Research notes
 
@@ -46,17 +45,17 @@ The research was cross-checked against institutional histories and profiles:
 
 | Figure | Source portrait | Credit | License |
 | --- | --- | --- | --- |
-| Alan Turing | [Alan turing header.jpg](https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg) (1951 Elliott & Fry portrait) | Elliott & Fry, National Portrait Gallery | Public domain (UK Crown / expired) |
-| Claude Shannon | [C.E. Shannon. Tekniska museet 43069 (2x3 crop).jpg](https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg) | Bell Telephone Laboratories / Tekniska museet | Public domain |
-| John von Neumann | [JohnvonNeumann-LosAlamos.gif](https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.gif) | Los Alamos National Laboratory | Public domain |
+| Alan Turing | [Alan Turing (1951).jpg](https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg) (1951 Elliott & Fry portrait, NPG x82217) | Elliott & Fry, National Portrait Gallery | Public domain (UK Crown / expired) |
+| Claude Shannon | [C.E. Shannon. Tekniska museet 43069.jpg](https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069.jpg) | Bell Telephone Laboratories / Tekniska museet | Public domain |
+| John von Neumann | [HD.3F.191 (11239892036).jpg](https://commons.wikimedia.org/wiki/File:HD.3F.191_(11239892036).jpg) (Los Alamos National Laboratory portrait) | Los Alamos National Laboratory | Public domain |
 | Grace Hopper | [Commodore Grace M. Hopper, USN (covered).jpg](https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg) | U.S. Navy / James S. Davis | Public domain |
 | John Backus | [John Backus at control panel at60-inch cyclotron.jpg](https://commons.wikimedia.org/wiki/File:John_Backus_at_control_panel_at60-inch_cyclotron.jpg) | Donald Cooksey, Lawrence Berkeley National Laboratory | Public domain |
 | John McCarthy | [John McCarthy Stanford.jpg](https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg) | null0 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
-| Edsger Dijkstra | [Edsger Dijkstra 1994.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Dijkstra_1994.jpg) | Andreas F. Borchert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Edsger Dijkstra | [Edsger Wybe Dijkstra.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Wybe_Dijkstra.jpg) | Hamilton Richards | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | C. A. R. Hoare | [Sir Tony Hoare IMG 5102.jpg](https://commons.wikimedia.org/wiki/File:Sir_Tony_Hoare_IMG_5102.jpg) | Rama | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en) |
 | Donald Knuth | [2012-06-16 Don Knuth on An Algorithmic View of the Universe.jpg](https://commons.wikimedia.org/wiki/File:2012-06-16_Don_Knuth_on_An_Algorithmic_View_of_the_Universe.jpg) | orcmid | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | Ken Thompson | [Brian Kernighan and Ken Thompson.jpg](https://commons.wikimedia.org/wiki/File:Brian_Kernighan_and_Ken_Thompson.jpg) | A.C.Diller | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| Edgar F. Codd | [Edgar F Codd.jpg](https://en.wikipedia.org/wiki/File:Edgar_F_Codd.jpg) (IBM Research archival portrait) | IBM Research / Wikipedia archival reference | Non-free historical reference (illustrated reinterpretation only) |
+| Edgar F. Codd | [IBM Research archival portrait](https://www.ibm.com/history/edgar-codd) | IBM Corporate Archives | Archival reference (check licensing for redistribution) |
 | Dennis Ritchie | [Dennis Ritchie (right) Receiving Japan Prize.jpeg](https://commons.wikimedia.org/wiki/File:Dennis_Ritchie_(right)_Receiving_Japan_Prize.jpeg) | Denise Panyik-Dale | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 
 ## Generation notes
