@@ -51,11 +51,11 @@ The research was cross-checked against institutional histories and profiles:
 | Grace Hopper | [Commodore Grace M. Hopper, USN (covered).jpg](https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg) | U.S. Navy / James S. Davis | Public domain |
 | John Backus | [John Backus at control panel at60-inch cyclotron.jpg](https://commons.wikimedia.org/wiki/File:John_Backus_at_control_panel_at60-inch_cyclotron.jpg) | Donald Cooksey, Lawrence Berkeley National Laboratory | Public domain |
 | John McCarthy | [John McCarthy Stanford.jpg](https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg) | null0 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
-| Edsger Dijkstra | [Edsger Wybe Dijkstra.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Wybe_Dijkstra.jpg) | Hamilton Richards | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| Edsger Dijkstra | [Edsger Dijkstra 1994.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Dijkstra_1994.jpg) | Andreas F. Borchert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | C. A. R. Hoare | [Sir Tony Hoare IMG 5102.jpg](https://commons.wikimedia.org/wiki/File:Sir_Tony_Hoare_IMG_5102.jpg) | Rama | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en) |
 | Donald Knuth | [2012-06-16 Don Knuth on An Algorithmic View of the Universe.jpg](https://commons.wikimedia.org/wiki/File:2012-06-16_Don_Knuth_on_An_Algorithmic_View_of_the_Universe.jpg) | orcmid | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | Ken Thompson | [Brian Kernighan and Ken Thompson.jpg](https://commons.wikimedia.org/wiki/File:Brian_Kernighan_and_Ken_Thompson.jpg) | A.C.Diller | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| Edgar F. Codd | [IBM Research archival portrait](https://www.ibm.com/history/edgar-codd) | IBM Corporate Archives | Archival reference (check licensing for redistribution) |
+| Edgar F. Codd | [Edgar F Codd.jpg](https://en.wikipedia.org/wiki/File:Edgar_F_Codd.jpg) (IBM Research archival portrait) | IBM Research / Wikipedia archival reference | Non-free historical reference (illustrated reinterpretation only) |
 | Dennis Ritchie | [Dennis Ritchie (right) Receiving Japan Prize.jpeg](https://commons.wikimedia.org/wiki/File:Dennis_Ritchie_(right)_Receiving_Japan_Prize.jpeg) | Denise Panyik-Dale | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 
 ## Generation notes
