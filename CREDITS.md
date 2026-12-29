@@ -1,12 +1,12 @@
 # Giants wallpaper research and credits
 
-All twelve wallpapers are unified archival mild-sepia reinterpretations on aged
-rag paper, pairing each individual's portrait with historically accurate
-drafting-ink diagrams, equations, and code from their foundational work. Each
-source portrait below was used as an identity reference for the generated
-illustration rather than directly composited. Captions were typeset separately
-in Liberation Sans so names and subtitles remain exact and uniform across the
-entire series.
+All twelve wallpapers are unified archival mild-sepia prints on aged rag paper,
+pairing each individual's portrait with historically accurate drafting-ink
+diagrams, equations, and code from their foundational work. Portraits are
+composited directly from archival photographs onto the mild-sepia vellum (except
+Edgar F. Codd, which uses an archival illustrated reinterpretation). Captions
+were typeset separately in Liberation Sans so names and subtitles remain exact
+and uniform across the entire series.
 
 ## Research notes
 
@@ -49,7 +49,7 @@ The research was cross-checked against institutional histories and profiles:
 | Alan Turing | [Alan turing header.jpg](https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg) (1951 Elliott & Fry portrait) | Elliott & Fry, National Portrait Gallery | Public domain (UK Crown / expired) |
 | Claude Shannon | [C.E. Shannon. Tekniska museet 43069 (2x3 crop).jpg](https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg) | Bell Telephone Laboratories / Tekniska museet | Public domain |
 | John von Neumann | [JohnvonNeumann-LosAlamos.gif](https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.gif) | Los Alamos National Laboratory | Public domain |
-| Grace Hopper | [Lt. Hopper in dress whites, 1944 or 1945](https://sova.si.edu/record/nmah.ac.0324) (Smithsonian NMAH Archives Center, Grace Murray Hopper Collection, NMAH.AC.0324, image NMAH-AC0324-0000041) | Photographer not identified; young Lt. Hopper choice introduced by [TechLuddite](https://github.com/TechLuddite) | Rights not established by the collection |
+| Grace Hopper | [Commodore Grace M. Hopper, USN (covered).jpg](https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg) | U.S. Navy / James S. Davis | Public domain |
 | John Backus | [John Backus at control panel at60-inch cyclotron.jpg](https://commons.wikimedia.org/wiki/File:John_Backus_at_control_panel_at60-inch_cyclotron.jpg) | Donald Cooksey, Lawrence Berkeley National Laboratory | Public domain |
 | John McCarthy | [John McCarthy Stanford.jpg](https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg) | null0 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | Edsger Dijkstra | [Edsger Dijkstra 1994.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Dijkstra_1994.jpg) | Andreas F. Borchert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -67,4 +67,3 @@ The research was cross-checked against institutional histories and profiles:
   2. Three-tier native-6K SVG drafting drawings (ghost hero construction bleeding off edges and passing behind shoulders, mid-weight working schematics, and selective crisp formulas/code), softly aged and composited in Multiply so the paper fiber shows through every stroke.
   3. High-resolution archival portraits composited in Multiply directly into the cream paper (avoiding 5× AI face upscaling so real silver-gelatin grain and skin texture hold up at 6K), with a local-tone face veil keeping eyes and skin clear of background lines.
   4. Unified 6K photographic micro-grain and one uniform Liberation Sans caption spec (Bold 224pt name, Regular 52pt tracked subtitle, shared colors and baseline).
-- Grace Hopper (`4-grace-hopper.jpg`) keeps the younger, smiling Lt. Hopper likeness introduced by [TechLuddite](https://github.com/TechLuddite) from the 1944–45 Smithsonian photograph, rendered as an archival medium-format studio portrait paired with COBOL, compiler pipeline, punched tape, and Mark II Relay #70 schematics. The Smithsonian collection does not establish an open license for that photograph, so its reuse rights remain unresolved.
