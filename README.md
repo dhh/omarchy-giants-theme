@@ -12,7 +12,7 @@ and cryptography.)
 
 ## Wallpapers
 
-Twelve mild-sepia archival portraits of the giants everything since was built
+Twelve mild-sepia portraits of the giants everything since was built
 on, paired with fine drafting-ink diagrams and equations from their
 contributions. Click any one for the full 6144×4096 wallpaper.
 
