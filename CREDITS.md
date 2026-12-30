@@ -15,7 +15,7 @@ and subtitles remain exact and uniform across the entire series.
 | Claude Shannon | Founded information theory and proved Boolean algebra could design digital switching circuits, defining the bit and channel capacity. | [02-claude-shannon.jpg](backgrounds/02-claude-shannon.jpg) |
 | John von Neumann | Defined the stored-program computer architecture (EDVAC) and pioneered merge sort, numerical analysis, and cellular automata. | [03-john-von-neumann.jpg](backgrounds/03-john-von-neumann.jpg) |
 | Grace Hopper | Developed one of the first compilers and helped define COBOL, making programming more accessible for business computing. | [04-grace-hopper.jpg](backgrounds/04-grace-hopper.jpg) |
-| John Backus | Led the creation of FORTRAN, introduced BNF with Peter Naur, and pioneered functional programming. | [05-john-backus.jpg](backgrounds/05-john-backus.jpg) |
+| Frances E. Allen | Pioneered optimizing compilers at IBM, from control flow and data flow analysis to a catalogue of program transformations with John Cocke, and was the first woman to win the Turing Award. | [05-frances-allen.jpg](backgrounds/05-frances-allen.jpg) |
 | John McCarthy | Invented Lisp and garbage collection, establishing symbolic computation, conditional expressions, and the foundations of AI. | [06-john-mccarthy.jpg](backgrounds/06-john-mccarthy.jpg) |
 | Edsger Dijkstra | Shaped algorithm design, structured programming, semaphores, and formal program construction. | [07-edsger-dijkstra.jpg](backgrounds/07-edsger-dijkstra.jpg) |
 | C. A. R. Hoare | Developed Quicksort, Hoare logic, and foundational ideas for specifying and verifying programs and concurrent systems. | [08-tony-hoare.jpg](backgrounds/08-tony-hoare.jpg) |
@@ -30,8 +30,8 @@ The research was cross-checked against institutional histories and profiles:
 - [IEEE Information Theory Society — Claude Shannon](https://www.itsoc.org/about/shannon)
 - [Institute for Advanced Study — John von Neumann](https://www.ias.edu/von-neumann)
 - [Computer History Museum — Grace Hopper](https://computerhistory.org/profile/grace-murray-hopper/)
-- [IBM — John Backus](https://www.ibm.com/history/john-backus)
-- [ACM — John Backus oral history](https://amturing.acm.org/pdf/BackusTuringTranscript.pdf)
+- [IBM — Frances Allen](https://www.ibm.com/history/frances-allen)
+- [Computer History Museum — Frances Allen](https://computerhistory.org/profile/frances-allen/)
 - [ACM — John McCarthy](https://amturing.acm.org/award_winners/mccarthy_1118322.cfm)
 - [University of Texas at Austin — Edsger Dijkstra](https://www.cs.utexas.edu/news/2002/edsger-wybe-dijkstra-1930-2002)
 - [University of Oxford — Tony Hoare](https://www.cs.ox.ac.uk/people/tony.hoare/)
@@ -45,11 +45,11 @@ The research was cross-checked against institutional histories and profiles:
 
 | Figure | Source portrait | Credit | License |
 | --- | --- | --- | --- |
-| Alan Turing | [Alan Turing (1951).jpg](https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg) (1951 Elliott & Fry portrait, NPG x82217) | Elliott & Fry, National Portrait Gallery | Public domain (UK Crown / expired) |
+| Alan Turing | [Alan Turing (1951).jpg](https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg) (1951 Elliott & Fry portrait, NPG x82217) | Elliott & Fry, National Portrait Gallery | Public domain (copyright expired) |
 | Claude Shannon | [C.E. Shannon. Tekniska museet 43069.jpg](https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069.jpg) | Bell Telephone Laboratories / Tekniska museet | Public domain |
 | John von Neumann | [HD.3F.191 (11239892036).jpg](https://commons.wikimedia.org/wiki/File:HD.3F.191_(11239892036).jpg) (Los Alamos National Laboratory portrait) | Los Alamos National Laboratory | Public domain |
 | Grace Hopper | [Commodore Grace M. Hopper, USN (covered).jpg](https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg) | U.S. Navy / James S. Davis | Public domain |
-| John Backus | [John Backus at control panel at60-inch cyclotron.jpg](https://commons.wikimedia.org/wiki/File:John_Backus_at_control_panel_at60-inch_cyclotron.jpg) | Donald Cooksey, Lawrence Berkeley National Laboratory | Public domain |
+| Frances E. Allen | [Allen mg 2541-c.jpg](https://commons.wikimedia.org/wiki/File:Allen_mg_2541-c.jpg) | Rama | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en) |
 | John McCarthy | [John McCarthy Stanford.jpg](https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg) | null0 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | Edsger Dijkstra | [Edsger Dijkstra 1994.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Dijkstra_1994.jpg) | Andreas F. Borchert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | C. A. R. Hoare | [Sir Tony Hoare IMG 5102.jpg](https://commons.wikimedia.org/wiki/File:Sir_Tony_Hoare_IMG_5102.jpg) | Rama | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en) |
@@ -65,4 +65,5 @@ The research was cross-checked against institutional histories and profiles:
   1. Five distinct mid-century archival drafting-vellum substrates (generated without text or people via Nano Banana, upscaled 4× with Real-ESRGAN `realesrgan-x4plus`, mapped through one shared mild-sepia tone curve calibrated to Hoare & Knuth, and finished with native-6K cotton-rag paper tooth).
   2. Three-tier native-6K SVG drafting drawings (ghost hero construction bleeding off edges and passing behind shoulders, mid-weight working schematics, and selective crisp formulas/code), softly aged and composited in Multiply so the paper fiber shows through every stroke.
   3. High-resolution archival portraits composited in Multiply directly into the cream paper (avoiding 5× AI face upscaling so real silver-gelatin grain and skin texture hold up at 6K), with a local-tone face veil keeping eyes and skin clear of background lines.
-  4. Unified 6K photographic micro-grain and one uniform Liberation Sans caption spec (Bold 224pt name, Regular 52pt tracked subtitle, shared colors and baseline).
+  4. Unified 6K photographic micro-grain and one uniform Liberation Sans caption spec (Bold 224pt name, Regular 52pt tracked subtitle, shared colors and baseline). Names and captions sit clear of the crop on both 16:10 and 16:9 screens.
+- The Frances E. Allen wallpaper was added later. Its paper is derived from the other eleven, without a new generated substrate or upscaling.
